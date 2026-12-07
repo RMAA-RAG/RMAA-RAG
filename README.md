@@ -1,2 +1,1 @@
-# RMAA-RAG
-RMAA Holdings RAG Parqet Shards Over Git That Have Skill Set And Loaded Directly In LiteLLM etc , Uses parqet 100kb shards to store public rag data , MIT License
+RMAA Holdings RAG Parquet Shards over Git — stores modular skill sets and public RAG data in 100 KB Parquet shards for direct loading into LiteLLM. MIT License.
